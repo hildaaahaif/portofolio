@@ -1,0 +1,348 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-color: #2a4365;
+  --accent-color: #319795;
+  --bg-color: #f7fafc;
+  --card-bg: #ffffff;
+  --card-alt-bg: #f1f5f9;
+  --text-dark: #2d3748;
+  --text-muted: #718096;
+  --border-color: #cbd5e1;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 2.5rem 2rem;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: #38bdf8;
+  transform: scale(1.05);
+}
+
+.container-layout {
+  display: flex;
+  flex-direction: row;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  gap: 2rem;
+}
+
+main {
+  flex: 3;
+  min-width: 0;
+}
+
+article,
+.about-card,
+.edu-section-card,
+.section-card {
+  background-color: var(--card-alt-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.8rem 2.2rem;
+  margin: 0 1.5rem 2rem 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  scroll-margin-top: 220px;
+}
+
+article {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  padding: 1.8rem;
+}
+
+article h2,
+.about-card h2,
+.edu-section-card h2,
+.section-card h2 {
+  color: var(--primary-color);
+  font-size: 1.4rem;
+  margin-bottom: 1.2rem;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.5rem;
+}
+
+article h3 {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  margin: 1.2rem 0 0.6rem 0;
+}
+
+article p,
+.about-card p {
+  color: var(--text-dark);
+  text-align: justify;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Skills Section */
+#skills ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.skill-group-title {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  margin: 1.5rem 0 0.8rem 0;
+  font-weight: 700;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.skill-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--accent-color);
+}
+
+.skill-card h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* Education Section */
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.edu-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background-color: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--accent-color);
+}
+
+.edu-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.edu-info h3 {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.1rem;
+  color: var(--primary-color);
+}
+
+.edu-institution {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 0.2rem;
+}
+
+.edu-year {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Sidebar / Aside */
+aside {
+  flex: 1;
+  background-color: var(--card-bg);
+  padding: 1.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+aside h2 {
+  color: var(--primary-color);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+aside img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+aside p {
+  font-size: 0.92rem;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+aside h3 {
+  font-size: 1.05rem;
+  color: var(--primary-color);
+  margin-top: 1.2rem;
+  margin-bottom: 0.8rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 0.8rem;
+  width: 100%;
+}
+
+aside ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 100%;
+}
+
+aside li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--primary-color);
+  background-color: #edf2f7;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+aside li a:hover {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+footer {
+  background-color: var(--primary-color);
+  color: #e2e8f0;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 3rem;
+  font-size: 0.88rem;
+}
+
+
+@media (max-width: 768px) {
+  header {
+    padding: 1.5rem 1rem;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+    word-break: break-word;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .container-layout {
+    flex-direction: column;
+    padding: 0 0.8rem;
+    margin: 1rem auto;
+  }
+
+  main {
+    order: 1;
+    width: 100%;
+  }
+
+  aside {
+    order: 2;
+    width: 100%;
+  }
+
+  article,
+  .about-card,
+  .edu-section-card,
+  .section-card {
+    margin: 0 0 1.5rem 0;
+    padding: 1.2rem 1rem;
+    width: 100%;
+  }
+}
